@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "دفتر الآجل",
+      "hasCanvas": false,
+      "bodyTextLen": 728,
+      "bodyTextHash": "a0acbca65e6498d50a2dd2066a5444269cc0bb5733aafd6e1d5e1b55174c4f8d",
+      "bodyTextPrefix": "دفتر الآجل حسابات العملاء، المسحوبات والسداد أدوات إجمالي الأجل ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "دفتر الآجل",
+      "hasCanvas": false,
+      "bodyTextLen": 728,
+      "bodyTextHash": "a0acbca65e6498d50a2dd2066a5444269cc0bb5733aafd6e1d5e1b55174c4f8d",
+      "bodyTextPrefix": "دفتر الآجل حسابات العملاء، المسحوبات والسداد أدوات إجمالي الأجل ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@import "@fontsource/cairo/arabic-400.css";
+@import "@fontsource/cairo/arabic-600.css";
+@import "@fontsource/cairo/arabic-700.css";
+@import "@fontsource/cairo/arabic-800.css";
+@import "@fontsource/cairo/latin-400.css";
+@import "@fontsource/cairo/latin-600.css";
+@import "@fontsource/cairo/latin-700.css";
+@import "@fontsource/cairo/latin-800.css";
+
+@theme {
+  --font-sans: "Cairo", "Segoe UI", "Tahoma", sans-serif;
+  --color-bg: #f3f6f5;
+  --color-surface: #ffffff;
+  --color-fg: #12211f;
+  --color-muted: #5c6f6c;
+  --color-primary: #0f766e;
+  --color-primary-hover: #0c5f59;
+  --color-primary-fg: #ffffff;
+  --color-primary-soft: #e7f4f2;
+  --color-border: #d5e2df;
+  --color-accent: #8a6508;
+  --color-accent-soft: #f8f1dc;
+  --color-danger: #9f2d2d;
+  --color-danger-fg: #ffffff;
+  --color-danger-soft: #fdecec;
+  --color-line: #e7eeec;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    text-rendering: optimizeLegibility;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-primary-soft);
+    color: var(--color-fg);
+  }
+}
+
+@keyframes sheet-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes sheet-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sheet-fade { animation: sheet-fade 160ms ease-out; }
+.sheet-in { animation: sheet-rise 180ms ease-out; }
+
+.tone-chip {
+  background: color-mix(in srgb, var(--color-primary-fg) 16%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet-fade,
+  .sheet-in {
+    animation: none;
+  }
+}
